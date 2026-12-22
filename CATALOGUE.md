@@ -2,48 +2,49 @@
 
 Site : https://adancedcourtage.github.io/ch-team-phones-maquettes/
 
-**152 références.** Généré le 23 septembre 2026.
+**153 références.** Généré le 23 septembre 2026.
 
 Les prix marqués ✅ sont les tarifs réels relevés sur les publications Instagram de la boutique.
 Les autres sont des estimations, à remplacer par la grille réelle.
 
 ---
 
-## iPhone — 41 références
+## iPhone — 42 références
 
 | Marque | Produit | Détails | Neuf | Reconditionné | Occasion |
 |---|---|---|---|---|---|
-| Apple | **iPhone 11** | 128 Go · double caméra | — | 2 450 DH | 2 300 DH |
-| Apple | **iPhone 11 Pro** | 64 Go · triple caméra · acier | — | 2 900 DH | 2 750 DH |
-| Apple | **iPhone 11 Pro Max** ✅ | 64 Go · OLED 6,5″ | — | 2 200 DH | 2 100 DH |
-| Apple | **iPhone 12** | 128 Go · 5G · MagSafe | — | 3 050 DH | 2 900 DH |
-| Apple | **iPhone 12 Pro** | 128 Go · LiDAR · acier | — | 3 600 DH | 3 400 DH |
-| Apple | **iPhone 12 Pro Max** ✅ | 256 Go · 6,7″ · LiDAR | — | 3 800 DH | 3 600 DH |
-| Apple | **iPhone 12 mini** | 64 Go · 5,4″ · 5G | — | 2 600 DH | 2 450 DH |
-| Apple | **iPhone 13** ✅ | 128 Go · A15 · double caméra | — | 3 250 DH | 3 050 DH |
-| Apple | **iPhone 13 Pro** ✅ | 128 Go · ProMotion 120 Hz | — | 4 550 DH | 4 300 DH |
-| Apple | **iPhone 13 Pro Max** | 256 Go · 6,7″ · ProMotion | — | 5 400 DH | 5 100 DH |
-| Apple | **iPhone 13 mini** | 128 Go · 5,4″ · A15 | — | 3 300 DH | 3 100 DH |
-| Apple | **iPhone 14** | 128 Go · Détection d'accident | — | 4 550 DH | 4 300 DH |
-| Apple | **iPhone 14 Plus** | 128 Go · 6,7″ · grande autonomie | — | 5 000 DH | 4 700 DH |
-| Apple | **iPhone 14 Pro** ✅ | 128 Go · Dynamic Island · 48 Mpx | — | 4 950 DH | 4 650 DH |
-| Apple | **iPhone 14 Pro Max** | 256 Go · 6,7″ · Dynamic Island | — | 6 800 DH | 6 400 DH |
-| Apple | **iPhone 15** ✅ | 128 Go · USB-C · A16 | — | 5 250 DH | 4 950 DH |
-| Apple | **iPhone 15 Plus** | 128 Go · 6,7″ · USB-C | — | 6 250 DH | 5 900 DH |
-| Apple | **iPhone 15 Pro** | 128 Go · titane · A17 Pro | — | 7 300 DH | 6 900 DH |
-| Apple | **iPhone 15 Pro Max** | 256 Go · téléobjectif 5× | — | 8 350 DH | 7 900 DH |
-| Apple | **iPhone 16** | 128 Go · A18 · Camera Control | 7 200 DH | 5 500 DH | 5 200 DH |
-| Apple | **iPhone 16 Plus** | 128 Go · 6,7″ · A18 | 8 100 DH | 6 200 DH | 5 850 DH |
-| Apple | **iPhone 16 Pro** | 128 Go · titane · A18 Pro | 9 600 DH | 7 300 DH | 6 900 DH |
-| Apple | **iPhone 16 Pro Max** | 256 Go · 6,9″ · A18 Pro | 11 200 DH | 8 550 DH | 8 050 DH |
-| Apple | **iPhone 16e** ✅ | 128 Go · A18 · Face ID | 4 300 DH | 3 600 DH | 3 400 DH |
-| Apple | **iPhone 17** | 256 Go · A19 · 6,3″ | 10 200 DH | 7 600 DH | 7 150 DH |
-| Apple | **iPhone 17 Air** | 256 Go · 5,6 mm · titane | 12 900 DH | 9 850 DH | 9 300 DH |
+| Apple | **iPhone 11** | 64 Go · double caméra | — | en boutique | 1 600 DH |
+| Apple | **iPhone 11 Pro** | 64 Go · triple caméra · acier | — | 2 900 DH | 1 800 DH |
+| Apple | **iPhone 11 Pro Max** ✅ | 64 Go · OLED 6,5″ | — | en boutique | 2 200 DH |
+| Apple | **iPhone 12** | 64 Go · 5G · MagSafe | — | en boutique | 2 200 DH |
+| Apple | **iPhone 12 Pro** | 128 Go · LiDAR · acier | — | 3 600 DH | 2 400 DH |
+| Apple | **iPhone 12 Pro Max** ✅ | 128 Go · 6,7″ · LiDAR | — | en boutique | 2 800 DH |
+| Apple | **iPhone 12 mini** | 64 Go · 5,4″ · 5G | — | 2 600 DH | 1 300 DH |
+| Apple | **iPhone 13** ✅ | 128 Go · A15 · double caméra | — | 3 250 DH | 3 000 DH |
+| Apple | **iPhone 13 Pro** ✅ | 128 Go · ProMotion 120 Hz | — | 4 550 DH | 4 000 DH |
+| Apple | **iPhone 13 Pro Max** | 128 Go · 6,7″ · ProMotion | — | en boutique | 4 800 DH |
+| Apple | **iPhone 13 mini** | 128 Go · 5,4″ · A15 | — | 3 300 DH | 2 000 DH |
+| Apple | **iPhone 14** | 128 Go · Détection d'accident | — | 4 550 DH | 3 500 DH |
+| Apple | **iPhone 14 Plus** | 128 Go · 6,7″ · grande autonomie | — | 5 000 DH | 3 800 DH |
+| Apple | **iPhone 14 Pro** ✅ | 128 Go · Dynamic Island · 48 Mpx | — | 4 950 DH | 4 800 DH |
+| Apple | **iPhone 14 Pro Max** | 128 Go · 6,7″ · Dynamic Island | — | en boutique | 5 500 DH |
+| Apple | **iPhone 15** ✅ | 128 Go · USB-C · A16 | — | 5 250 DH | 4 800 DH |
+| Apple | **iPhone 15 Plus** | 128 Go · 6,7″ · USB-C | — | 6 250 DH | 5 300 DH |
+| Apple | **iPhone 15 Pro** | 128 Go · titane · A17 Pro | — | 7 300 DH | 6 000 DH |
+| Apple | **iPhone 15 Pro Max** | 256 Go · téléobjectif 5× | — | 8 350 DH | 7 200 DH |
+| Apple | **iPhone 16** | 128 Go · A18 · Camera Control | 7 200 DH | en boutique | 6 100 DH |
+| Apple | **iPhone 16 Plus** | 128 Go · 6,7″ · A18 | 8 100 DH | en boutique | 7 000 DH |
+| Apple | **iPhone 16 Pro** | 128 Go · titane · A18 Pro | 9 600 DH | 7 300 DH | 7 000 DH |
+| Apple | **iPhone 16 Pro Max** | 256 Go · 6,9″ · A18 Pro | 11 200 DH | en boutique | 9 000 DH |
+| Apple | **iPhone 16e** ✅ | 128 Go · A18 · Face ID | 4 300 DH | en boutique | 3 800 DH |
+| Apple | **iPhone 17** | 256 Go · A19 · 6,3″ | 10 200 DH | en boutique | 7 800 DH |
+| Apple | **iPhone 17 Air** | 256 Go · 5,6 mm · titane | 9 200 DH | en boutique | 7 800 DH |
 | Apple | **iPhone 17 Pro** | 256 Go · A19 Pro · aluminium | 12 000 DH | 10 800 DH | 10 200 DH |
-| Apple | **iPhone 17 Pro Max** | 256 Go · 6,9″ · A19 Pro | 13 800 DH | 12 100 DH | 11 400 DH |
+| Apple | **iPhone 17 Pro Max** | 256 Go · 6,9″ · A19 Pro | 13 800 DH | 12 100 DH | 11 800 DH |
 | Apple | **iPhone 17e** | 128 Go · A19 · Face ID | 5 600 DH | 4 300 DH | 4 050 DH |
-| Apple | **iPhone 18 Pro** | 256 Go · A20 Pro · ouverture variable | 16 400 DH | — | — |
-| Apple | **iPhone 18 Pro Max** | 256 Go · 6,9″ · A20 Pro | 17 900 DH | — | — |
+| Apple | **iPhone 18 Pro** | 256 Go · A20 Pro · ouverture variable | 15 000 DH | — | — |
+| Apple | **iPhone 18 Pro Max** | 256 Go · 6,9″ · A20 Pro | 17 000 DH | — | — |
+| Apple | **iPhone Duo** | 256 Go · écran pliable | 27 000 DH | — | — |
 | Apple | **iPhone 7** | 32 Go · écran 4,7″ | — | 700 DH | 650 DH |
 | Apple | **iPhone 7 Plus** | 32 Go · 5,5″ · double caméra | — | 900 DH | 850 DH |
 | Apple | **iPhone 8** | 64 Go · charge sans fil | — | 950 DH | 900 DH |

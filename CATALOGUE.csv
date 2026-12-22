@@ -1,35 +1,36 @@
 ﻿Categorie;Marque;Produit;Details;Prix neuf (DH);Prix reconditionne (DH);Prix occasion (DH);Prix reel confirme;Identifiant fichier photo
-iPhone;Apple;iPhone 11;128 Go · double caméra;;2450;2300;non;iphone-11.jpg
-iPhone;Apple;iPhone 11 Pro;64 Go · triple caméra · acier;;2900;2750;non;iphone-11-pro.jpg
-iPhone;Apple;iPhone 11 Pro Max;64 Go · OLED 6,5″;;2200;2100;oui;iphone-11-pro-max.jpg
-iPhone;Apple;iPhone 12;128 Go · 5G · MagSafe;;3050;2900;non;iphone-12.jpg
-iPhone;Apple;iPhone 12 Pro;128 Go · LiDAR · acier;;3600;3400;non;iphone-12-pro.jpg
-iPhone;Apple;iPhone 12 Pro Max;256 Go · 6,7″ · LiDAR;;3800;3600;oui;iphone-12-pro-max.jpg
-iPhone;Apple;iPhone 12 mini;64 Go · 5,4″ · 5G;;2600;2450;non;iphone-12-mini.jpg
-iPhone;Apple;iPhone 13;128 Go · A15 · double caméra;;3250;3050;oui;iphone-13.jpg
-iPhone;Apple;iPhone 13 Pro;128 Go · ProMotion 120 Hz;;4550;4300;oui;iphone-13-pro.jpg
-iPhone;Apple;iPhone 13 Pro Max;256 Go · 6,7″ · ProMotion;;5400;5100;non;iphone-13-pro-max.jpg
-iPhone;Apple;iPhone 13 mini;128 Go · 5,4″ · A15;;3300;3100;non;iphone-13-mini.jpg
-iPhone;Apple;iPhone 14;128 Go · Détection d'accident;;4550;4300;non;iphone-14.jpg
-iPhone;Apple;iPhone 14 Plus;128 Go · 6,7″ · grande autonomie;;5000;4700;non;iphone-14-plus.jpg
-iPhone;Apple;iPhone 14 Pro;128 Go · Dynamic Island · 48 Mpx;;4950;4650;oui;iphone-14-pro.jpg
-iPhone;Apple;iPhone 14 Pro Max;256 Go · 6,7″ · Dynamic Island;;6800;6400;non;iphone-14-pro-max.jpg
-iPhone;Apple;iPhone 15;128 Go · USB-C · A16;;5250;4950;oui;iphone-15.jpg
-iPhone;Apple;iPhone 15 Plus;128 Go · 6,7″ · USB-C;;6250;5900;non;iphone-15-plus.jpg
-iPhone;Apple;iPhone 15 Pro;128 Go · titane · A17 Pro;;7300;6900;non;iphone-15-pro.jpg
-iPhone;Apple;iPhone 15 Pro Max;256 Go · téléobjectif 5×;;8350;7900;non;iphone-15-pro-max.jpg
-iPhone;Apple;iPhone 16;128 Go · A18 · Camera Control;7200;5500;5200;non;iphone-16.jpg
-iPhone;Apple;iPhone 16 Plus;128 Go · 6,7″ · A18;8100;6200;5850;non;iphone-16-plus.jpg
-iPhone;Apple;iPhone 16 Pro;128 Go · titane · A18 Pro;9600;7300;6900;non;iphone-16-pro.jpg
-iPhone;Apple;iPhone 16 Pro Max;256 Go · 6,9″ · A18 Pro;11200;8550;8050;non;iphone-16-pro-max.jpg
-iPhone;Apple;iPhone 16e;128 Go · A18 · Face ID;4300;3600;3400;oui;iphone-16e.jpg
-iPhone;Apple;iPhone 17;256 Go · A19 · 6,3″;10200;7600;7150;non;iphone-17.jpg
-iPhone;Apple;iPhone 17 Air;256 Go · 5,6 mm · titane;12900;9850;9300;non;iphone-17-air.jpg
+iPhone;Apple;iPhone 11;64 Go · double caméra;;;1600;non;iphone-11.jpg
+iPhone;Apple;iPhone 11 Pro;64 Go · triple caméra · acier;;2900;1800;non;iphone-11-pro.jpg
+iPhone;Apple;iPhone 11 Pro Max;64 Go · OLED 6,5″;;;2200;oui;iphone-11-pro-max.jpg
+iPhone;Apple;iPhone 12;64 Go · 5G · MagSafe;;;2200;non;iphone-12.jpg
+iPhone;Apple;iPhone 12 Pro;128 Go · LiDAR · acier;;3600;2400;non;iphone-12-pro.jpg
+iPhone;Apple;iPhone 12 Pro Max;128 Go · 6,7″ · LiDAR;;;2800;oui;iphone-12-pro-max.jpg
+iPhone;Apple;iPhone 12 mini;64 Go · 5,4″ · 5G;;2600;1300;non;iphone-12-mini.jpg
+iPhone;Apple;iPhone 13;128 Go · A15 · double caméra;;3250;3000;oui;iphone-13.jpg
+iPhone;Apple;iPhone 13 Pro;128 Go · ProMotion 120 Hz;;4550;4000;oui;iphone-13-pro.jpg
+iPhone;Apple;iPhone 13 Pro Max;128 Go · 6,7″ · ProMotion;;;4800;non;iphone-13-pro-max.jpg
+iPhone;Apple;iPhone 13 mini;128 Go · 5,4″ · A15;;3300;2000;non;iphone-13-mini.jpg
+iPhone;Apple;iPhone 14;128 Go · Détection d'accident;;4550;3500;non;iphone-14.jpg
+iPhone;Apple;iPhone 14 Plus;128 Go · 6,7″ · grande autonomie;;5000;3800;non;iphone-14-plus.jpg
+iPhone;Apple;iPhone 14 Pro;128 Go · Dynamic Island · 48 Mpx;;4950;4800;oui;iphone-14-pro.jpg
+iPhone;Apple;iPhone 14 Pro Max;128 Go · 6,7″ · Dynamic Island;;;5500;non;iphone-14-pro-max.jpg
+iPhone;Apple;iPhone 15;128 Go · USB-C · A16;;5250;4800;oui;iphone-15.jpg
+iPhone;Apple;iPhone 15 Plus;128 Go · 6,7″ · USB-C;;6250;5300;non;iphone-15-plus.jpg
+iPhone;Apple;iPhone 15 Pro;128 Go · titane · A17 Pro;;7300;6000;non;iphone-15-pro.jpg
+iPhone;Apple;iPhone 15 Pro Max;256 Go · téléobjectif 5×;;8350;7200;non;iphone-15-pro-max.jpg
+iPhone;Apple;iPhone 16;128 Go · A18 · Camera Control;7200;;6100;non;iphone-16.jpg
+iPhone;Apple;iPhone 16 Plus;128 Go · 6,7″ · A18;8100;;7000;non;iphone-16-plus.jpg
+iPhone;Apple;iPhone 16 Pro;128 Go · titane · A18 Pro;9600;7300;7000;non;iphone-16-pro.jpg
+iPhone;Apple;iPhone 16 Pro Max;256 Go · 6,9″ · A18 Pro;11200;;9000;non;iphone-16-pro-max.jpg
+iPhone;Apple;iPhone 16e;128 Go · A18 · Face ID;4300;;3800;oui;iphone-16e.jpg
+iPhone;Apple;iPhone 17;256 Go · A19 · 6,3″;10200;;7800;non;iphone-17.jpg
+iPhone;Apple;iPhone 17 Air;256 Go · 5,6 mm · titane;9200;;7800;non;iphone-17-air.jpg
 iPhone;Apple;iPhone 17 Pro;256 Go · A19 Pro · aluminium;12000;10800;10200;non;iphone-17-pro.jpg
-iPhone;Apple;iPhone 17 Pro Max;256 Go · 6,9″ · A19 Pro;13800;12100;11400;non;iphone-17-pro-max.jpg
+iPhone;Apple;iPhone 17 Pro Max;256 Go · 6,9″ · A19 Pro;13800;12100;11800;non;iphone-17-pro-max.jpg
 iPhone;Apple;iPhone 17e;128 Go · A19 · Face ID;5600;4300;4050;non;iphone-17e.jpg
-iPhone;Apple;iPhone 18 Pro;256 Go · A20 Pro · ouverture variable;16400;;;non;iphone-18-pro.jpg
-iPhone;Apple;iPhone 18 Pro Max;256 Go · 6,9″ · A20 Pro;17900;;;non;iphone-18-pro-max.jpg
+iPhone;Apple;iPhone 18 Pro;256 Go · A20 Pro · ouverture variable;15000;;;non;iphone-18-pro.jpg
+iPhone;Apple;iPhone 18 Pro Max;256 Go · 6,9″ · A20 Pro;17000;;;non;iphone-18-pro-max.jpg
+iPhone;Apple;iPhone Duo;256 Go · écran pliable;27000;;;non;iphone-duo.jpg
 iPhone;Apple;iPhone 7;32 Go · écran 4,7″;;700;650;non;iphone-7.jpg
 iPhone;Apple;iPhone 7 Plus;32 Go · 5,5″ · double caméra;;900;850;non;iphone-7-plus.jpg
 iPhone;Apple;iPhone 8;64 Go · charge sans fil;;950;900;non;iphone-8.jpg
